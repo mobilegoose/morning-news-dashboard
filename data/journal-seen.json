@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-11-26T15:55:00Z",
+  "updated_at": "2026-11-28T15:47:00Z",
   "articles": [
+    {
+      "pmid": "43104612",
+      "doi": "10.1002/cam4.72499",
+      "canonical_url": "https://onlinelibrary.wiley.com/doi/full/10.1002/cam4.72499",
+      "title": "Preoperative Treatment for Potential Resectable Esophageal Cancer: Insights From a Multicenter Real-World Study",
+      "topic": "esophageal cancer; neoadjuvant chemoimmunotherapy; serplulimab; pathologic response; retrospective multicenter study",
+      "publication_date": "2026-11-27"
+    },
+    {
+      "pmid": "43104678",
+      "doi": "10.1002/acm2.70924",
+      "canonical_url": "https://aapm.onlinelibrary.wiley.com/doi/full/10.1002/acm2.70924",
+      "title": "Feasibility of artificial intelligence-assisted deliverable volumetric-modulated arc therapy planning for esophageal cancer",
+      "topic": "esophageal cancer; radiation therapy; artificial intelligence; treatment planning; feasibility study",
+      "publication_date": "2026-11-27"
+    },
     {
       "pmid": null,
       "doi": "10.1038/s41562-026-02626-x",
