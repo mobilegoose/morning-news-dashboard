@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-11-30T10:52:00-05:00",
+  "updated_at": "2026-12-01T10:39:00-05:00",
   "articles": [
+    {
+      "pmid": "43105725",
+      "doi": "10.1590/1980-5764-DN-2026-0544",
+      "canonical_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13813202/",
+      "title": "Cognitive impairment and depression after stroke: frequency and associated factors in Kinshasa",
+      "topic": "stroke; cognitive impairment; depression; rehabilitation; cross-sectional study",
+      "publication_date": "2026-11-27"
+    },
+    {
+      "pmid": "43105737",
+      "doi": "10.1590/1980-5764-DN-2026-0546",
+      "canonical_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13813201/",
+      "title": "Effectiveness of nonpharmacological interventions according to dementia severity: a systematic review",
+      "topic": "dementia; nonpharmacological interventions; rehabilitation; systematic review",
+      "publication_date": "2026-11-27"
+    },
+    {
+      "pmid": "43106494",
+      "doi": "10.1002/cam4.72364",
+      "canonical_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13816166/",
+      "title": "UBQLN2 Promotes CD4+ T Cell Exhaustion-Like Dysfunction in the Esophageal Cancer Tumor Microenvironment via KYNU/CCL2",
+      "topic": "esophageal cancer; tumor immunology; translational research; preclinical mechanism",
+      "publication_date": "2026-11-28"
+    },
     {
       "pmid": "43108692",
       "doi": "10.3803/EnM.2026.2913",
