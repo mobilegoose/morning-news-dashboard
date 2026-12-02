@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-01T10:39:00-05:00",
+  "updated_at": "2026-12-02T10:44:00-05:00",
   "articles": [
+    {
+      "pmid": "43109056",
+      "doi": "10.1093/narcan/zcag034",
+      "canonical_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13816590/",
+      "title": "A single-cell atlas of the inflammation-dysplasia-carcinoma sequence in human gallbladder cancer",
+      "topic": "gallbladder cancer; Compassionate Allowances; single-cell atlas; tumor immunology; exploratory human tissue study",
+      "publication_date": "2026-11-28"
+    },
     {
       "pmid": "43105725",
       "doi": "10.1590/1980-5764-DN-2026-0544",
