@@ -1,16 +1,18 @@
 # Official SSA Compassionate Allowances conditions
 # Source: https://www.ssa.gov/compassionateallowances/conditions.htm
-# Verified: 2026-07-20
-# Count: 300
+# Verified: 2026-12-02
+# Count: 314
 # One canonical SSA condition name per line. The search workflow also uses shorter disease names and aliases where appropriate.
 
 1p36 Deletion Syndrome
 Acute Leukemia
+Adenylosuccinate Lyase Deficiency – Neonatal Form and Type 1
 Adrenal Cancer - with distant metastases or inoperable, unresectable or recurrent
 Adult Heart Transplant Wait List – Status Levels 1-4
 Adult Non-Hodgkin Lymphoma
 Adult Onset Huntington Disease
 Aicardi-Goutieres Syndrome
+Aicardi Syndrome
 Alexander Disease (ALX) - Neonatal and Infantile
 Allan-Herndon-Dudley Syndrome
 Alobar Holoprosencephaly
@@ -33,13 +35,16 @@ Ataxia Telangiectasia
 Atypical Teratoid/Rhabdoid Tumor
 Au-Kline Syndrome
 Bainbridge-Ropers Syndrome
+Baraitser-Winter Syndrome
 Batten Disease
+Beare-Stevenson Cutis Gyrata Syndrome
 Beta Thalassemia Major
 Bilateral Anophthalmia
 Bilateral Optic Atrophy- Infantile
 Bilateral Retinoblastoma
 Bladder Cancer - with distant metastases or inoperable or unresectable
 Blastic Plasmacytoid Dendritic Cell Neoplasm
+Bohring-Opitz Syndrome
 Breast Cancer - with distant metastases or inoperable or unresectable
 CACH--Vanishing White Matter Disease-Infantile and Childhood Onset Forms
 Calciphylaxis
@@ -47,6 +52,7 @@ Carey-Fineman-Ziter Syndrome
 Canavan Disease (CD)
 Carcinoma of Unknown Primary Site
 Cardiac Amyloidosis- AL Type
+CASK-Related Gene Disorders
 Caudal Regression Syndrome - Types III and IV
 CDKL5 Deficiency Disorder
 Cerebro Oculo Facio Skeletal (COFS) Syndrome
@@ -116,6 +122,7 @@ Hepatoblastoma
 Hepatocellular Carcinoma
 Hepatopulmonary Syndrome
 Hepatorenal Syndrome
+Hepatosplenic T-Cell Lymphoma
 Histiocytic Malignancies
 Histiocytosis Syndromes
 Hoyeraal-Hreidarsson Syndrome
@@ -139,6 +146,7 @@ Kidney Cancer - inoperable or unresectable
 Kleefstra Syndrome
 Krabbe Disease (KD) – Infantile
 Kufs Disease - Type A and B
+Lafora Disease
 Large Intestine Cancer - with distant metastasis or inoperable, unresectable or recurrent
 Late Infantile Neuronal Ceroid Lipofuscinoses
 Leber Congenital Amaurosis
@@ -156,6 +164,7 @@ Malignant Brain Stem Gliomas – Childhood
 Malignant Ectomesenchymoma
 Malignant Gastrointestinal Stromal Tumor
 Malignant Germ Cell Tumor
+Malignant Migrating Partial Seizures of Infancy (MMPSI)
 Malignant Multiple Sclerosis
 Malignant Renal Rhabdoid Tumor
 Mantle Cell Lymphoma (MCL)
@@ -197,6 +206,7 @@ NUT Carcinoma
 Obliterative Bronchiolitis
 Ohtahara Syndrome
 Oligodendroglioma Brain Cancer- Grade III
+OPHN1 Syndrome
 Ornithine Transcarbamylase (OTC) Deficiency
 Orthochromatic Leukodystrophy with Pigmented Glia
 Osteogenesis Imperfecta (OI) - Type II
@@ -225,8 +235,10 @@ Pleural Mesothelioma
 Pompe Disease – Infantile
 Pontocerebellar Hypoplasia
 Posterior Cortical Atrophy
+Primary Cardiac Sarcoma
 Primary Central Nervous System Lymphoma
 Primary Effusion Lymphoma
+Primary Intracranial Malignant Melanoma
 Primary Omental Cancer
 Primary Peritoneal Cancer
 Primary Progressive Aphasia
@@ -293,8 +305,10 @@ Turnpenny Fry Syndrome
 Ullrich Congenital Muscular Dystrophy
 Ureter Cancer - with distant metastases or inoperable, unresectable or recurrent
 Usher Syndrome - Type I
+Uveal Melanoma – with Metastases
 Ventricular Assist Device Recipient - Left, Right, or Biventricular
 Walker Warburg Syndrome
+Warburg Micro Syndrome
 WHO Grade III Meningiomas
 Wolf-Hirschhorn Syndrome
 Wolman Disease
@@ -304,4 +318,3 @@ Xeroderma Pigmentosum
 Young-Onset Alzheimer’s Disease
 Zellweger Syndrome
 Zhu-Tokita-Takenouchi-Kim Syndrome
-
