@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-02T10:44:00-05:00",
+  "updated_at": "2026-12-04T10:35:00-05:00",
   "articles": [
+    {
+      "pmid": "43132962",
+      "doi": "10.1038/s41591-026-04764-1",
+      "canonical_url": "https://www.nature.com/articles/s41591-026-04764-1",
+      "title": "Long-term dengue control in a hyperendemic setting following a city-wide Wolbachia deployment",
+      "topic": "dengue; Wolbachia; public health; prospective surveillance; vector control",
+      "publication_date": "2026-12-03"
+    },
     {
       "pmid": "43109056",
       "doi": "10.1093/narcan/zcag034",
